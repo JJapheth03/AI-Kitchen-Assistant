@@ -1,0 +1,6 @@
+# Virtual Environment
+venv/
+
+# Temporary files
+__pycache__/
+temp_speech.mp3
